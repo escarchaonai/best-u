@@ -23,6 +23,8 @@
 - **Broken heading links.** The first decision log used a link syntax that GitHub does not support. The AI found and fixed it.
 - **Repeated the diff in the commit message.** The first commit message draft had 12 action lines that copied the decision files of the same commit. This broke the project's own commit rule. The owner asked if so much detail was necessary. → D-017: minimum commit messages that refer to IDs.
 
+- **Did the work but did not teach.** The AI produced documents and decisions, but it did not explain why each step exists or how to apply it to a team. The owner said at the end of the session that they did not learn anything. This fails goal G1. → First task of the next session: define the tutor role of the assistant.
+
 ## 4. What changes
 
 - All decisions follow the elicitation process: one question at a time, researched options, owner selects.

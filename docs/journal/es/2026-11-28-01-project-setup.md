@@ -23,6 +23,8 @@
 - **Enlaces rotos a apartados.** El primer registro de decisiones usaba una sintaxis de enlaces que GitHub no admite. La IA lo detectó y lo corrigió.
 - **Repitió el diff en el mensaje del commit.** El primer borrador del mensaje tenía 12 líneas que copiaban los archivos de decisiones del mismo commit. Eso incumplía la regla de commits del propio proyecto. Pregunté si hacía falta tanto detalle. → D-017: mensajes de commit mínimos que hacen referencia a los IDs.
 
+- **Hizo el trabajo, pero no enseñó.** La IA generó documentos y decisiones, pero no explicó por qué existe cada paso ni cómo aplicarlo a un equipo. Al final de la sesión dije que no había aprendido nada. Esto incumple el objetivo G1. → Primera tarea de la próxima sesión: definir el rol de profesor de la IA.
+
 ## 4. Qué cambia
 
 - Todas las decisiones siguen el proceso de preguntas: una cada vez, opciones investigadas y elijo yo.
