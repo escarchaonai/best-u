@@ -140,6 +140,7 @@ Decisions D-001 to D-017: docs/decisions/README.md
 | `process` | Process documents |
 | `decisions` | Decision records (`docs/decisions/`) |
 | `journal` | Learning journal |
+| `learning` | Learning notebook (`docs/learning/`) |
 | `assistant` | `CLAUDE.md` and assistant configuration |
 | `repo` | Repository setup (`README.md`, `.gitignore`) |
 

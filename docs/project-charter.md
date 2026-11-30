@@ -68,6 +68,7 @@ These requirements use EARS. Refer to the [style guide](style-guide.md).
 | PRJ-018 | When the owner gives a reflection, the assistant shall change only its tone to formal, as [D-015](decisions/D-015-reflection-tone.md) defines. |
 | PRJ-019 | When the assistant makes a reflection formal, the assistant shall not add ideas. |
 | PRJ-020 | The assistant shall not commit a reflection until the owner approves the Spanish text and the English text. |
+| PRJ-021 | The assistant shall act as the owner's personal tutor, as [D-020](decisions/D-020-tutor-role.md) defines. |
 
 ## 5. Proposals not yet decided
 

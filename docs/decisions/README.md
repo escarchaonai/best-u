@@ -31,3 +31,5 @@ This folder has one file for each project decision ([D-014](D-014-decision-recor
 | [D-017](D-017-commit-message-detail.md) | Commit message detail | 2026-11-28 | Accepted |
 | [D-018](D-018-github-account-and-repository.md) | GitHub account and repository name | 2026-11-28 | Accepted |
 | [D-019](D-019-commit-author-identity.md) | Commit author identity | 2026-11-28 | Accepted |
+| [D-020](D-020-tutor-role.md) | Tutor role of the assistant | 2026-11-30 | Partly superseded by D-021 |
+| [D-021](D-021-interactive-test.md) | Interactive end-of-session test | 2026-11-30 | Accepted |
